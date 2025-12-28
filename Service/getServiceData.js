@@ -14,7 +14,7 @@ router.post('/getServiceData',async(req,res)=>{
      console.log(service);
      for(let ele of services){
           const distance=getDistanceKm(lat,lng,ele.lat,ele.lng);
-          if(distance<=1000){
+          if(distance<=5000){
              console.log(distance);
              ele["distance"]=distance.toFixed(2);
              data.push(ele);
